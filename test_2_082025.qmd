@@ -1,0 +1,288 @@
+---
+title: "Data Visualization: A Review of the Data Science Lifecycle"
+author: "<br><br><span style='font-size:25px;'><strong>Lesley Chapman Hannah, Ph.D., M.S.</strong></span><br>College of Graduate Studies<br>Northeast Ohio Medical University"
+
+format: 
+  revealjs:
+    #theme: solarized
+    css: style.css
+    slide-number: true
+    chalkboard: 
+      buttons: false
+    preview-links: auto
+    logo: images/Flame.jpg
+    #css: styles.css
+    
+---
+
+
+## <span style="font-size:80%">Data Science Lifecycle</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+- Data science lifecycle describes how data scientists turn raw data into knowledge and communicate results
+- Data science lifecycle provides a scaffold for understanding where **uncertainty** arises and how **robustness** must be established
+- Data visualization is an important tool across different stages of the data science life cycle
+- Lecture will review the data science lifecycle and its application in biomedical research
+
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+::: footer
+:::
+
+
+## <span style="font-size:80%">Data Science Lifecycle</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+- structure for creating insight from data
+- life cycle consists of the following steps:
+  - import
+  - tidy
+  - transform
+  - visualize
+  - model
+  - communicate
+
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+
+:::
+::: footer
+:::
+
+## <span style="font-size:80%">Data Science Lifecycle: Import</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+- establishes connection between biomedical systems and the analytical environment
+- data sources such as clinical records, laboratory outputs, imaging pipelines, and public health datasets each carry structure, conventions, and context
+
+
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+
+:::
+::: footer
+:::
+
+## <span style="font-size:80%">Data Science Lifecycle: Import</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+- import step preserves factors such as the following within one’s dataset:
+  - measurement units
+  - temporal alignment	
+  - patient or sample identifiers
+  - data provenance
+
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+
+:::
+::: footer
+:::
+
+
+## <span style="font-size:80%">Data Science Lifecycle: Tidy</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+
+- strategy for organizing data so that each variable occupies a column, each observation occupies a row, and each value occupies a cell enables seamless use of analytical and visualization tools
+- once data is transformed, the following can occur:
+  - supports longitudinal analysis
+  - enables cohort comparisons
+  - aligns naturally with visualization grammars
+  - simplifies collaboration across teams
+
+
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+
+:::
+::: footer
+:::
+
+## <span style="font-size:80%">Data Science Lifecycle: Transform</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+
+- stage of lifecycle that includes filtering cohorts, deriving variables, summarizing outcomes, and organizing data at clinically meaningful levels
+- examples of transformations in biomedical research:
+  - define study populations
+  - encode clinical definitions
+  - create interpretable measures
+  - prepare data for visualization and modeling
+
+
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+
+:::
+::: footer
+:::
+
+## <span style="font-size:80%">Data Science Lifecycle: Model</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+
+- formal approach to answering focused questions
+- statistical and machine learning models estimate effects, characterize uncertainty, and support prediction
+- modeling step leads to the following:
+  - build on insights from visualization
+  - complement exploratory analysis
+  - provide quantitative summaries
+  - support evidence-based decisions
+
+
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+
+:::
+::: footer
+:::
+
+## <span style="font-size:80%">Data Science Lifecycle: Communicate</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+
+- communication translates analytical results into forms that support action
+- reports, dashboards, figures, and narratives enable stakeholders to engage with findings in ways that align with their expertise and responsibilities
+- effective communication:
+  - clarifies results
+  - conveys uncertainty
+  - supports clinical and operational decisions
+
+
+
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+
+:::
+::: footer
+:::
+
+
+## <span style="font-size:80%">Data Science Lifecycle: Communicate</span> {.smaller}
+
+::: columns
+::: {.column width="50%"}
+
+- communication translates analytical results into forms that support action
+- reports, dashboards, figures, and narratives enable stakeholders to engage with findings in ways that align with their expertise and responsibilities
+- effective communication:
+  - clarifies results
+  - conveys uncertainty
+  - supports clinical and operational decisions
+
+
+
+<span style="font-size:50%">Wickham, H., et al. “R for data science”. (2017)</span>
+:::
+
+::: {.column width="50%"}
+![](images/figure_1.png){.border .border-thick}
+
+::: incremental
+
+
+:::
+:::
+
+:::
+::: footer
+:::
+
+
+
+## <span style="font-size:80%">Summary</span> {.smaller}
+
+- data science lifecycle provides a conceptual structure for understanding how biomedical data progress from raw sources to interpretable results and decisions
+- data visualization is an analytical tool that supports understanding, interpretation, and validation at every stage of the lifecycle
+- data visualization has a central role in reasoning, communication, and decision-making
+- aligns analytical practice with the realities of healthcare systems and scientific research
+- `next lectures`: discuss how visualizing uncertainty and robustness have a role in the data science lifecycle
+
+
+::: footer
+
+:::
+
+
